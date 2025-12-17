@@ -7,4 +7,9 @@ __pycache__/
 data/           # کل پوشه
 models/*.pt     # فقط وزن‌های PyTorch
 !data/.keep     # این فایل را علی‌رغم ignore نگه دار
+
 .vscode
+
+
+# test files 
+test*
