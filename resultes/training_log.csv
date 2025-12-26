@@ -1,0 +1,3061 @@
+id_model,acc_val,acc_train,loss_val,loss_train,signales,persion_val,labelse,classes_labeles,parametrs
+6c6b9fc2-b410-4cdf-aae6-1501c02787e6,22.916666666666668,19.207192480588475,1.7918294668197632,1.7908507585525513,['Ecg'],0,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""6c6b9fc2-b410-4cdf-aae6-1501c02787e6/0"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""0"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.01""
+}"
+6c6b9fc2-b410-4cdf-aae6-1501c02787e6,35.416666666666664,20.147118921127912,1.75244140625,1.7833651304244995,['Ecg'],1,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""6c6b9fc2-b410-4cdf-aae6-1501c02787e6/1"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""1"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.01""
+}"
+6c6b9fc2-b410-4cdf-aae6-1501c02787e6,29.166666666666668,17.940335104209236,1.7855428457260132,1.788727045059204,['Ecg'],2,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""6c6b9fc2-b410-4cdf-aae6-1501c02787e6/2"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""2"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.01""
+}"
+6c6b9fc2-b410-4cdf-aae6-1501c02787e6,22.916666666666668,18.961994278708623,1.7939859628677368,1.7879332304000854,['Ecg'],3,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""6c6b9fc2-b410-4cdf-aae6-1501c02787e6/3"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""3"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.01""
+}"
+6c6b9fc2-b410-4cdf-aae6-1501c02787e6,25.0,18.63506334286882,1.7889810800552368,1.7875539064407349,['Ecg'],4,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""6c6b9fc2-b410-4cdf-aae6-1501c02787e6/4"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""4"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.01""
+}"
+6c6b9fc2-b410-4cdf-aae6-1501c02787e6,27.083333333333332,20.18798528810789,1.7880045175552368,1.7812007665634155,['Ecg'],5,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""6c6b9fc2-b410-4cdf-aae6-1501c02787e6/5"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""5"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.01""
+}"
+6c6b9fc2-b410-4cdf-aae6-1501c02787e6,29.166666666666668,19.043727012668572,1.78887939453125,1.7871289253234863,['Ecg'],6,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""6c6b9fc2-b410-4cdf-aae6-1501c02787e6/6"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""6"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.01""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,25.0,20.392317123007764,1.7913818359375,1.7825090885162354,['Ecg'],0,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/0"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""0"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,31.25,18.757662443808744,1.7487386465072632,1.7860078811645508,['Ecg'],1,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/1"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""1"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,33.333333333333336,19.3297915815284,1.7837117910385132,1.7837011814117432,['Ecg'],2,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/2"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""2"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,31.25,19.370657948508377,1.770751953125,1.7837426662445068,['Ecg'],3,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/3"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""3"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,31.25,19.820187985288108,1.7868245840072632,1.7839016914367676,['Ecg'],4,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/4"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""4"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,25.0,18.71679607682877,1.7916055917739868,1.7899917364120483,['Ecg'],5,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/5"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""5"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,27.083333333333332,19.24805884756845,1.7859293222427368,1.7848258018493652,['Ecg'],6,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/6"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""6"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,25.0,20.351450756027788,1.7848917245864868,1.783095359802246,['Ecg'],7,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/7"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""7"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,29.166666666666668,19.08459337964855,1.7860513925552368,1.7845675945281982,['Ecg'],8,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/8"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""8"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,31.25,18.961994278708623,1.78546142578125,1.7864928245544434,['Ecg'],9,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/9"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""9"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,22.916666666666668,19.697588884348182,1.7906290292739868,1.7829842567443848,['Ecg'],10,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/10"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""10"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,26.53061224489796,19.623875715453803,1.7961775064468384,1.7825216054916382,['Ecg'],11,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/11"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""11"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,22.916666666666668,20.147118921127912,1.7920938730239868,1.7810672521591187,['Ecg'],12,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/12"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""12"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,27.083333333333332,20.474049856967717,1.7896524667739868,1.781879186630249,['Ecg'],13,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/13"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""13"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,27.083333333333332,19.53412341642828,1.7773030996322632,1.7848074436187744,['Ecg'],14,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/14"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""14"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,28.26086956521739,19.35483870967742,1.7869607210159302,1.7854397296905518,['Ecg'],15,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/15"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""15"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,27.083333333333332,19.288925214548428,1.7895101308822632,1.7844704389572144,['Ecg'],16,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/16"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""16"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,25.0,19.08459337964855,1.766265869140625,1.7864079475402832,['Ecg'],17,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/17"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""17"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,25.0,18.79852881078872,1.7892252206802368,1.787316918373108,['Ecg'],18,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/18"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""18"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,37.5,19.77932161830813,1.782196044921875,1.784338355064392,['Ecg'],19,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/19"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""19"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,29.166666666666668,20.310584389047815,1.79150390625,1.7803785800933838,['Ecg'],20,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/20"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""20"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,33.333333333333336,19.574989783408256,1.77752685546875,1.783512830734253,['Ecg'],21,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/21"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""21"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,25.0,19.45239068246833,1.7914835214614868,1.7858091592788696,['Ecg'],22,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/22"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""22"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,31.25,19.656722517368205,1.7838134765625,1.7873154878616333,['Ecg'],23,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/23"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""23"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,29.166666666666668,19.411524315488354,1.7842813730239868,1.7889798879623413,['Ecg'],24,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/24"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""24"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,31.25,19.53412341642828,1.7798868417739868,1.783024787902832,['Ecg'],25,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/25"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""25"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,35.416666666666664,19.901920719248057,1.7722371816635132,1.7836908102035522,['Ecg'],26,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/26"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""26"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,25.0,17.695136902329384,1.7893880605697632,1.791805386543274,['Ecg'],27,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/27"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""27"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,27.083333333333332,19.61585615038823,1.7888997793197632,1.7831019163131714,['Ecg'],28,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/28"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""28"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,27.083333333333332,19.61585615038823,1.7894490957260132,1.7856539487838745,['Ecg'],29,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/29"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""29"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,29.166666666666668,19.901920719248057,1.7734781503677368,1.785844087600708,['Ecg'],30,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/30"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""30"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,29.166666666666668,17.327339599509603,1.7913411855697632,1.7912123203277588,['Ecg'],31,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/31"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""31"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,33.333333333333336,19.3297915815284,1.7848104238510132,1.7868878841400146,['Ecg'],32,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/32"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""32"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,22.916666666666668,19.411524315488354,1.7889810800552368,1.785560131072998,['Ecg'],33,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/33"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""33"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,25.0,19.942787086228034,1.7876180410385132,1.7823702096939087,['Ecg'],34,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/34"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""34"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,25.0,20.392317123007764,1.78765869140625,1.7824746370315552,['Ecg'],35,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/35"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""35"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,35.416666666666664,19.942787086228034,1.77557373046875,1.7837456464767456,['Ecg'],36,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/36"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""36"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,29.166666666666668,19.656722517368205,1.78662109375,1.7830177545547485,['Ecg'],37,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/37"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""37"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,39.583333333333336,20.18798528810789,1.76483154296875,1.7833112478256226,['Ecg'],38,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/38"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""38"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,18.75,16.755210461789947,1.9119058847427368,1.8014329671859741,['Ecg'],39,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/39"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""39"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,31.25,19.493257049448303,1.7785238027572632,1.7831045389175415,['Ecg'],40,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/40"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""40"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,31.25,19.73845525132816,1.7766317129135132,1.783068060874939,['Ecg'],41,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/41"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""41"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,27.083333333333332,19.697588884348182,1.7723184823989868,1.7835158109664917,['Ecg'],42,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/42"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""42"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,31.25,19.53412341642828,1.7747802734375,1.7855628728866577,['Ecg'],43,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/43"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""43"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,29.166666666666668,19.411524315488354,1.78997802734375,1.7862613201141357,['Ecg'],44,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/44"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""44"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,31.25,19.0028606456886,1.76690673828125,1.7870525121688843,['Ecg'],45,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/45"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""45"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,22.916666666666668,19.45239068246833,1.7885538339614868,1.787117600440979,['Ecg'],46,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/46"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""46"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,22.916666666666668,19.574989783408256,1.78839111328125,1.7842046022415161,['Ecg'],47,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/47"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""47"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,27.083333333333332,19.493257049448303,1.7839559316635132,1.787045955657959,['Ecg'],48,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/48"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""48"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,27.083333333333332,19.697588884348182,1.7824300527572632,1.7857173681259155,['Ecg'],49,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/49"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""49"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,22.916666666666668,19.493257049448303,1.79144287109375,1.7814853191375732,['Ecg'],50,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/50"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""50"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+1bf26e68-e71e-48e9-bdb2-ab9df9efe230,35.416666666666664,19.61585615038823,1.7444661855697632,1.7830840349197388,['Ecg'],51,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""1bf26e68-e71e-48e9-bdb2-ab9df9efe230/51"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""51"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,22.272170004086636,1.77838134765625,1.766358733177185,['Ecg'],0,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/0"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""0"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,27.083333333333332,20.51491622394769,1.7861734628677368,1.7711012363433838,['Ecg'],1,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/1"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""1"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,31.25,19.942787086228034,1.7711181640625,1.7792261838912964,['Ecg'],2,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/2"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""2"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,31.25,21.986105435226808,1.7549234628677368,1.7646015882492065,['Ecg'],3,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/3"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""3"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,33.333333333333336,22.59910093992644,1.7650960683822632,1.758354902267456,['Ecg'],4,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/4"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""4"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,25.0,20.88271352676747,1.7867431640625,1.7793289422988892,['Ecg'],5,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/5"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""5"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,27.083333333333332,20.51491622394769,1.7920328378677368,1.7828611135482788,['Ecg'],6,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/6"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""6"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,33.333333333333336,21.536575398447077,1.7471719980239868,1.7688218355178833,['Ecg'],7,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/7"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""7"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,31.25,21.25051082958725,1.7779947519302368,1.765036702156067,['Ecg'],8,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/8"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""8"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,21.740907233346956,1.7579549551010132,1.7666527032852173,['Ecg'],9,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/9"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""9"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,21.536575398447077,1.7923787832260132,1.7727099657058716,['Ecg'],10,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/10"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""10"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,22.448979591836736,20.400654129190514,1.7923908233642578,1.7776415348052979,['Ecg'],11,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/11"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""11"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,21.90437270126686,1.78692626953125,1.770423412322998,['Ecg'],12,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/12"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""12"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,25.0,20.18798528810789,1.7812296152114868,1.7784394025802612,['Ecg'],13,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/13"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""13"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,25.0,21.127911728647323,1.78424072265625,1.7762322425842285,['Ecg'],14,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/14"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""14"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,28.26086956521739,21.39648836259698,1.77706778049469,1.7671476602554321,['Ecg'],15,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/15"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""15"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,27.083333333333332,23.620760114425828,1.7886759042739868,1.7529983520507812,['Ecg'],16,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/16"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""16"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,21.822639967306905,1.763427734375,1.7810966968536377,['Ecg'],17,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/17"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""17"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,21.986105435226808,1.7883504629135132,1.768271565437317,['Ecg'],18,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/18"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""18"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,39.583333333333336,23.334695545566,1.7247213125228882,1.757546305656433,['Ecg'],19,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/19"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""19"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,22.916666666666668,20.147118921127912,1.7917886972427368,1.780577540397644,['Ecg'],20,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/20"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""20"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,35.416666666666664,21.863506334286882,1.7555338144302368,1.7684637308120728,['Ecg'],21,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/21"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""21"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,21.332243563547202,1.7862752676010132,1.7724361419677734,['Ecg'],22,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/22"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""22"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,21.61830813240703,1.7743326425552368,1.7702072858810425,['Ecg'],23,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/23"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""23"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,27.083333333333332,23.293829178586023,1.7909952402114868,1.7669806480407715,['Ecg'],24,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/24"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""24"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,35.416666666666664,20.923579893747444,1.77740478515625,1.7786335945129395,['Ecg'],25,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/25"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""25"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,27.083333333333332,21.659174499387003,1.7706298828125,1.7713414430618286,['Ecg'],26,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/26"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""26"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,25.0,20.474049856967717,1.7907308340072632,1.7798882722854614,['Ecg'],27,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/27"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""27"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,33.333333333333336,22.313036371066612,1.7750040292739868,1.7671339511871338,['Ecg'],28,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/28"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""28"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,31.25,22.026971802206784,1.7852579355239868,1.770770788192749,['Ecg'],29,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/29"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""29"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,33.333333333333336,21.781773600326932,1.7418416738510132,1.7704755067825317,['Ecg'],30,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/30"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""30"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,21.41397629750715,1.7623494863510132,1.7709587812423706,['Ecg'],31,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/31"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""31"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,27.083333333333332,21.291377196567225,1.7826741933822632,1.7756999731063843,['Ecg'],32,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/32"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""32"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,20.88271352676747,1.789306640625,1.7763159275054932,['Ecg'],33,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/33"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""33"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,33.333333333333336,21.863506334286882,1.7069498300552368,1.7704228162765503,['Ecg'],34,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/34"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""34"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,23.498161013485902,1.7749429941177368,1.7559220790863037,['Ecg'],35,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/35"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""35"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,27.083333333333332,21.373109930527175,1.7784830331802368,1.7762315273284912,['Ecg'],36,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/36"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""36"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,21.25051082958725,1.79046630859375,1.7664072513580322,['Ecg'],37,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/37"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""37"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,22.916666666666668,21.046178994687374,1.7884725332260132,1.7753119468688965,['Ecg'],38,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/38"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""38"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,20.833333333333332,19.288925214548428,1.8111368417739868,1.7816044092178345,['Ecg'],39,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/39"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""39"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,21.332243563547202,1.78924560546875,1.7710659503936768,['Ecg'],40,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/40"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""40"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,33.333333333333336,20.841847159787495,1.7724405527114868,1.7737318277359009,['Ecg'],41,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/41"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""41"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,25.0,21.209644462607276,1.783203125,1.7730156183242798,['Ecg'],42,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/42"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""42"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,29.166666666666668,21.61830813240703,1.7559000253677368,1.7705882787704468,['Ecg'],43,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/43"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""43"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,27.083333333333332,21.373109930527175,1.7871297597885132,1.7723792791366577,['Ecg'],44,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/44"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""44"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,39.583333333333336,22.394769105026562,1.7019754648208618,1.758208990097046,['Ecg'],45,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/45"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""45"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,31.25,20.228851655087862,1.7720947265625,1.7741981744766235,['Ecg'],46,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/46"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""46"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,20.833333333333332,20.26971802206784,1.7913818359375,1.780426263809204,['Ecg'],47,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/47"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""47"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,27.083333333333332,22.88516550878627,1.789306640625,1.7639548778533936,['Ecg'],48,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/48"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""48"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,25.0,20.596648957907643,1.7884927988052368,1.7700494527816772,['Ecg'],49,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/49"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""49"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,22.916666666666668,20.637515324887616,1.7904866933822632,1.7752054929733276,['Ecg'],50,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/50"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""50"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+459683dd-d28c-4d58-8f06-93bda9ddadf3,31.25,21.127911728647323,1.7852376699447632,1.7788695096969604,['Ecg'],51,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""459683dd-d28c-4d58-8f06-93bda9ddadf3/51"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""51"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,22.916666666666668,22.06783816918676,1.7925211191177368,1.7656505107879639,['Ecg'],0,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/0"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""0"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,25.0,21.577441765427054,1.7908529043197632,1.7766549587249756,['Ecg'],1,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/1"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""1"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,39.583333333333336,21.863506334286882,1.7367349863052368,1.7665565013885498,['Ecg'],2,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/2"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""2"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,27.083333333333332,20.678381691867592,1.7842813730239868,1.7711251974105835,['Ecg'],3,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/3"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""3"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,33.333333333333336,22.026971802206784,1.7869058847427368,1.7744451761245728,['Ecg'],4,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/4"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""4"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,31.25,22.476501838986515,1.7696737051010132,1.7591921091079712,['Ecg'],5,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/5"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""5"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,18.75,21.1687780956273,1.79437255859375,1.7721675634384155,['Ecg'],6,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/6"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""6"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,25.0,21.495709031467104,1.7858480215072632,1.7717292308807373,['Ecg'],7,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/7"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""7"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,31.25,23.007764609726195,1.7737833261489868,1.7668523788452148,['Ecg'],8,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/8"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""8"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,27.083333333333332,21.25051082958725,1.7829385995864868,1.7757779359817505,['Ecg'],9,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/9"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""9"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,29.166666666666668,21.536575398447077,1.771240234375,1.7704195976257324,['Ecg'],10,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/10"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""10"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,28.571428571428573,20.727718724448078,1.7767059803009033,1.7744990587234497,['Ecg'],11,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/11"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""11"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,27.083333333333332,21.94523906824683,1.7891641855239868,1.781032919883728,['Ecg'],12,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/12"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""12"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,31.25,22.51736820596649,1.7875570058822632,1.7693313360214233,['Ecg'],13,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/13"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""13"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,27.083333333333332,20.228851655087862,1.7901815176010132,1.7786437273025513,['Ecg'],14,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/14"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""14"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,28.26086956521739,20.048999591670068,1.7888926267623901,1.783044457435608,['Ecg'],15,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/15"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""15"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,25.0,21.495709031467104,1.7896322011947632,1.7682826519012451,['Ecg'],16,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/16"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""16"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,27.083333333333332,21.659174499387003,1.7697550058364868,1.7641338109970093,['Ecg'],17,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/17"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""17"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,27.083333333333332,20.310584389047815,1.790283203125,1.7801952362060547,['Ecg'],18,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/18"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""18"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,41.666666666666664,21.61830813240703,1.7272542715072632,1.7700951099395752,['Ecg'],19,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/19"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""19"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,25.0,21.41397629750715,1.79022216796875,1.7734054327011108,['Ecg'],20,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/20"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""20"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,25.0,20.351450756027788,1.7887979745864868,1.7808868885040283,['Ecg'],21,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/21"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""21"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,29.166666666666668,21.25051082958725,1.7756754159927368,1.7723883390426636,['Ecg'],22,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/22"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""22"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,27.083333333333332,23.252962811606047,1.78875732421875,1.760208249092102,['Ecg'],23,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/23"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""23"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,25.0,21.209644462607276,1.7889200448989868,1.7796604633331299,['Ecg'],24,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/24"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""24"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,31.25,20.26971802206784,1.7706705331802368,1.778878092765808,['Ecg'],25,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/25"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""25"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,27.083333333333332,22.721700040866367,1.7628988027572632,1.7555277347564697,['Ecg'],26,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/26"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""26"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,25.0,23.007764609726195,1.78076171875,1.761391520500183,['Ecg'],27,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/27"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""27"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,29.166666666666668,21.536575398447077,1.791748046875,1.7638161182403564,['Ecg'],28,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/28"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""28"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,27.083333333333332,21.1687780956273,1.7866414785385132,1.770594835281372,['Ecg'],29,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/29"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""29"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,33.333333333333336,21.822639967306905,1.77276611328125,1.767777681350708,['Ecg'],30,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/30"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""30"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,35.416666666666664,21.41397629750715,1.7775675058364868,1.7648812532424927,['Ecg'],31,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/31"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""31"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,31.25,21.209644462607276,1.780517578125,1.7671183347702026,['Ecg'],32,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/32"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""32"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,29.166666666666668,21.863506334286882,1.7855224609375,1.7679959535598755,['Ecg'],33,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/33"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""33"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,29.166666666666668,20.26971802206784,1.7900594472885132,1.7826547622680664,['Ecg'],34,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/34"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""34"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,25.0,21.127911728647323,1.7935384511947632,1.7653805017471313,['Ecg'],35,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/35"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""35"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,37.5,21.209644462607276,1.7457071542739868,1.7705081701278687,['Ecg'],36,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/36"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""36"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,27.083333333333332,21.41397629750715,1.7745767831802368,1.7734869718551636,['Ecg'],37,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/37"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""37"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,37.5,22.14957090314671,1.7643839120864868,1.7634938955307007,['Ecg'],38,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/38"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""38"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,20.833333333333332,19.574989783408256,1.7908731698989868,1.7806732654571533,['Ecg'],39,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/39"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""39"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,29.166666666666668,21.90437270126686,1.7713216543197632,1.76772940158844,['Ecg'],40,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/40"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""40"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,25.0,22.190437270126687,1.7938436269760132,1.7648322582244873,['Ecg'],41,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/41"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""41"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,33.333333333333336,22.394769105026562,1.7529500722885132,1.7589319944381714,['Ecg'],42,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/42"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""42"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,41.666666666666664,22.639967306906417,1.7528482675552368,1.7592886686325073,['Ecg'],43,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/43"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""43"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,27.083333333333332,21.291377196567225,1.7849527597427368,1.772222876548767,['Ecg'],44,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/44"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""44"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,31.25,21.41397629750715,1.76959228515625,1.7694989442825317,['Ecg'],45,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/45"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""45"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,31.25,20.18798528810789,1.7877401113510132,1.7806729078292847,['Ecg'],46,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/46"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""46"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,33.333333333333336,21.70004086636698,1.7755126953125,1.7737172842025757,['Ecg'],47,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/47"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""47"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,31.25,23.089497343686148,1.7752481698989868,1.7572859525680542,['Ecg'],48,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/48"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""48"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,27.083333333333332,21.454842664487128,1.790283203125,1.7669874429702759,['Ecg'],49,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/49"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""49"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,29.166666666666668,21.822639967306905,1.78985595703125,1.762848973274231,['Ecg'],50,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/50"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""50"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+f1853ca2-4a84-4c96-9e72-8bedd54d7378,33.333333333333336,22.88516550878627,1.7901407480239868,1.765037178993225,['Ecg'],51,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""f1853ca2-4a84-4c96-9e72-8bedd54d7378/51"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_2layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""51"",
+    ""signales"": ""['Ecg']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,29.166666666666668,24.68328565590519,1.7649739980697632,1.7635753154754639,['Eda_RB'],0,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/0"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""0"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,37.5,23.86595831630568,1.6749063730239868,1.7438504695892334,['Eda_RB'],1,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/1"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""1"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,39.583333333333336,29.587249693502248,1.5614370107650757,1.6534790992736816,['Eda_RB'],2,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/2"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""2"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,20.833333333333332,20.228851655087862,1.79058837890625,1.7826911211013794,['Eda_RB'],3,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/3"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""3"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,31.25,23.13036371066612,1.7618612051010132,1.7703917026519775,['Eda_RB'],4,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/4"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""4"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,25.0,21.94523906824683,1.7739053964614868,1.7765144109725952,['Eda_RB'],5,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/5"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""5"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,25.0,19.45239068246833,1.792724609375,1.7811658382415771,['Eda_RB'],6,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/6"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""6"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,41.666666666666664,26.726604004903965,1.584119200706482,1.7127074003219604,['Eda_RB'],7,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/7"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""7"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,37.5,20.596648957907643,1.720550537109375,1.7812851667404175,['Eda_RB'],8,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/8"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""8"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,25.0,20.26971802206784,1.7772216796875,1.7817069292068481,['Eda_RB'],9,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/9"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""9"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,33.333333333333336,23.947691050265632,1.7220255136489868,1.735753059387207,['Eda_RB'],10,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/10"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""10"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,34.69387755102041,23.58953393295176,1.7124322652816772,1.7566877603530884,['Eda_RB'],11,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/11"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""11"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,33.333333333333336,28.64732325296281,1.7303060293197632,1.6528916358947754,['Eda_RB'],12,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/12"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""12"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,27.083333333333332,21.94523906824683,1.7713216543197632,1.7739619016647339,['Eda_RB'],13,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/13"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""13"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,31.25,19.98365345320801,1.7656656503677368,1.7827976942062378,['Eda_RB'],14,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/14"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""14"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,30.434782608695652,21.028991425071457,1.71265709400177,1.780258297920227,['Eda_RB'],15,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/15"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""15"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,22.916666666666668,24.07029015120556,1.7878621816635132,1.772322416305542,['Eda_RB'],16,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/16"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""16"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,27.083333333333332,23.334695545566,1.7861734628677368,1.7757551670074463,['Eda_RB'],17,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/17"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""17"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,39.583333333333336,26.522272170004086,1.7461954355239868,1.7579034566879272,['Eda_RB'],18,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/18"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""18"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,35.416666666666664,19.861054352268084,1.7336221933364868,1.7832247018814087,['Eda_RB'],19,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/19"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""19"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,27.083333333333332,24.438087454025336,1.7490438222885132,1.7364829778671265,['Eda_RB'],20,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/20"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""20"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,33.333333333333336,20.88271352676747,1.7346292734146118,1.7812292575836182,['Eda_RB'],21,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/21"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""21"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,33.333333333333336,25.909276665304454,1.7533365488052368,1.7292447090148926,['Eda_RB'],22,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/22"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""22"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,39.583333333333336,28.442991418062935,1.5292867422103882,1.6885799169540405,['Eda_RB'],23,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/23"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""23"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,37.5,23.825091949325707,1.6914438009262085,1.7598484754562378,['Eda_RB'],24,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/24"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""24"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,33.333333333333336,22.762566407846343,1.7379556894302368,1.7763580083847046,['Eda_RB'],25,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/25"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""25"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,27.083333333333332,21.087045361667347,1.76788330078125,1.7819511890411377,['Eda_RB'],26,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/26"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""26"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,31.25,21.209644462607276,1.7617594003677368,1.7750877141952515,['Eda_RB'],27,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/27"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""27"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,31.25,26.890069472823868,1.78448486328125,1.6926155090332031,['Eda_RB'],28,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/28"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""28"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,33.333333333333336,25.41888026154475,1.7300618886947632,1.7629802227020264,['Eda_RB'],29,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/29"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""29"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,39.583333333333336,29.46465059256232,1.6299234628677368,1.6562384366989136,['Eda_RB'],30,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/30"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""30"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,27.083333333333332,20.96444626072742,1.7513427734375,1.7820290327072144,['Eda_RB'],31,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/31"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""31"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,27.083333333333332,28.156926849203106,1.7863973379135132,1.731260895729065,['Eda_RB'],32,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/32"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""32"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,33.333333333333336,19.901920719248057,1.76708984375,1.7816458940505981,['Eda_RB'],33,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/33"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""33"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,50.0,30.404577033101756,1.44940185546875,1.6533344984054565,['Eda_RB'],34,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/34"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""34"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,37.5,26.644871270944012,1.7525228261947632,1.7563977241516113,['Eda_RB'],35,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/35"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""35"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,25.0,24.23375561912546,1.7556356191635132,1.7541165351867676,['Eda_RB'],36,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/36"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""36"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,22.916666666666668,22.35390273804659,1.7921142578125,1.7759373188018799,['Eda_RB'],37,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/37"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""37"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,25.0,21.127911728647323,1.786376953125,1.7798887491226196,['Eda_RB'],38,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/38"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""38"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,27.083333333333332,21.005312627707397,1.7901611328125,1.781775951385498,['Eda_RB'],39,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/39"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""39"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"
+773dc292-dcc6-47ca-8060-7cd445a3025c,25.0,23.57989374744585,1.7562917470932007,1.7677876949310303,['Eda_RB'],40,Heater_cleaned,[0 1 2 3 4 5],"{
+    ""save_name"": ""773dc292-dcc6-47ca-8060-7cd445a3025c/40"",
+    ""classes_model"": ""<class 'base_modeles.Resnet.ResNetWang_1layer'>"",
+    ""irn"": ""1"",
+    ""persion_val"": ""40"",
+    ""signales"": ""['Eda_RB']"",
+    ""batch_size"": ""4096"",
+    ""label_col"": ""Heater_cleaned"",
+    ""windowsize"": ""8"",
+    ""z_score_normalization"": ""True"",
+    ""fs"": ""256"",
+    ""save_model_dir"": ""/mnt/d/code/pain/cnn_lstm_signall-pain-/history"",
+    ""num_epochs"": ""10000"",
+    ""learning_rate"": ""0.001""
+}"

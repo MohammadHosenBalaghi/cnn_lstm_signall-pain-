@@ -175,6 +175,8 @@ def create_data(signales,
             
         # 6. Create Windows
         window_data, label_data = create_window(df, signales, label_col, windowsize, h, fs)
+        if label_col  == 'Heater_cleaned':
+            unique_vals, label_data = np.unique(label_data, return_inverse=True)
         
         if len(window_data) > 0:
             batch_data_list.append(window_data)

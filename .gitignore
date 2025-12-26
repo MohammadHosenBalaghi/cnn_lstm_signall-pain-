@@ -13,3 +13,7 @@ models/*.pt     # فقط وزن‌های PyTorch
 
 # test files 
 test*
+
+
+# hisory 
+history/*
